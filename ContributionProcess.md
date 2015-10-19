@@ -1,2 +1,3 @@
 This guide documents the best way to make various types of contribution to Spark-CEP, including what is required before submitting a code change.
+
 Contributing to Spark-CEP doesn't just mean writing code. Helping new users on the mailing list, testing releases, and improving documentation are also welcome. In fact, proposing significant code changes usually requires first gaining experience and credibility within the community by helping in other ways. This is also a guide to becoming an effective contributor.
