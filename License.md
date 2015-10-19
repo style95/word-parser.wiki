@@ -1,4 +1,4 @@
-Spark-CEP is Open Source software under the Apache 2.0 license. Complete license and copyright information can be found within the code.
+Spark-CEP is Open Source software under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0). Complete license and copyright information can be found within the code.
 
 > Copyright 2015 Samsung Electronics Co., Ltd.
 
