@@ -1,5 +1,4 @@
 ###Project Roles
-***
 
 The _*Spark-CEP*_ Project currently recognizes the following two official roles: Committer, and Contributor
 
