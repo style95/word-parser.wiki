@@ -3,7 +3,7 @@
 ##Getting Started
 
 ##About
-* Roadmap
+* [Roadmap](https://github.com/style95/word-parser/wiki/Roadmap)
 * Governance
 * License
 
