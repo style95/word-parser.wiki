@@ -5,5 +5,5 @@ In the absence of SQL-like query engine for streams and the lack of fundamental 
 
 Spark-CEP provides following features:
 
-1. DStream based tightly-coupled API
+1. SQL API tightly-coupled DStream
 1. 
