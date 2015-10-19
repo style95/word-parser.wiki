@@ -1,7 +1,7 @@
 #### [Home](https://github.com/style95/word-parser/wiki/Home)
 
 #### Getting Started
-[Introduction](https://github.com/style95/word-parser)
+* [Introduction](https://github.com/style95/word-parser)
 
 #### About
 * [Roadmap](https://github.com/style95/word-parser/wiki/Roadmap)
