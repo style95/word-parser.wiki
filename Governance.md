@@ -25,18 +25,18 @@ A **_Committer_** is a Contributor who is also responsible for the maintenance o
 Committers have the following rights and responsibilities, in addition to those listed for Contributors:
 
 ##### Rights
+* Right to set the overall organization of the source code of the project
+* Right to participate in the decision-making of the project, in conjunction with the Reviewers.
 * Right to set goals for the short and medium terms for the project being maintained.
 * Right to exceptionally make more invasive changes to the source code, when required.
 * Right to approve own contribution, after discussing with other Contributors.
 * Right and responsibility to participate in the feature development process.
-* Right to set the overall organization of the source code of the project
-* Right to participate in the decision-making of the project, in conjunction with the Reviewers.
 
 ##### Responsibilities
+* Responsibility to guide and direct the development towards goals.
+* Responsibility to sets the goals and roadmap for the project
 * Responsibility to ensure all contributions of the project have been reviewed within reasonable time.
 * Responsibility to ensure the quality of the code to expected levels.
 * Responsibility to monitor discussions in the community.
 * Responsibility to participate in the quality verification and release process, when those happen.
-* Responsibility to oversee and facilitate the development of the JerryScript source code under the governance rules of the JerryScript Open Source project.
-* Responsibility to guide and direct the development towards goals.
-* Responsibility to sets the goals and roadmap for the project
+* Responsibility to oversee and facilitate the development of the Spark-CEP source code under the governance rules of the Spark-CEP Open Source project.
