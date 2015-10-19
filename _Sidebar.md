@@ -6,7 +6,3 @@
 #### About
 * [Governance](https://github.com/style95/word-parser/wiki/Governance)
 * [License](https://github.com/style95/word-parser/wiki/License)
-
-#### Development
-* [Committers](https://github.com/style95/word-parser/wiki/Committers)
-* [How to Contribute](https://github.com/style95/word-parser/wiki/How-to-Contribute)
