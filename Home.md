@@ -4,9 +4,9 @@
 
 ##About
 * [Roadmap](https://github.com/style95/word-parser/wiki/Roadmap)
-* Governance
-* License
+* [Governance](https://github.com/style95/word-parser/wiki/Governance)
+* [License](https://github.com/style95/word-parser/wiki/License)
 
 ## Development
-* Committers
-* How to contribute?
+* [Committers](https://github.com/style95/word-parser/wiki/Committers)
+* [How To Contribute?](https://github.com/style95/word-parser/wiki/ContributionProcess)
