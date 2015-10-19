@@ -1,4 +1,4 @@
-#SPARK-CEP Wiki
+#Spark-CEP Wiki
 
 ##Getting Started
 * [Introduction](https://github.com/style95/word-parser)
