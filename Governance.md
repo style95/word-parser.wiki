@@ -1,43 +1,20 @@
-## Project Roles
+#### Current Committers
 
-The **_Spark-CEP_** Project currently recognizes the following two official roles: Committer, and Contributor
+| Name | Organization | Username |
+|:--:|:---:|:----:|
+| Junseok Heo | Samsung Electronics Co., Ltd. | 
+| Dongwoo Kim | Samsung Electronics Co., Ltd. | 
+| Jaehoon Ko |  Samsung Electronics Co., Ltd.  | 
+| Ohchan Kwon |  Samsung Electronics Co., Ltd. | 
+| Robert B. Kim |  Samsung Electronics Co., Ltd.  | 
+| Dongkyoung Kim |  Samsung Electronics Co., Ltd.  |
 
 
-#### Contributor
-A **_Contributor_** is a developer who wishes to contribute to the project, at any level.
-Contributors who show dedication and skill are rewarded with additional rights and responsibilities. Their opinions weight more when decision are made, in a fully meritocratic fashion.
+#### Becoming a Committer
+To get started contributing to Spark-CEP, learn [how to contribute](https://github.com/style95/word-parser/wiki/ContributionProcess) – anyone can submit patches, documentation and examples to the project. The one of committers can recommends new candidates from the active contributors, based on their contributions to Spark-CEP. And the candidates are promoted by voting among all committers. The qualifications for new committers include:
 
-##### Rights
-* Right to contribute code, documentation, translations, artwork, etc.
-* Right to report defects (bugs) and suggestions for enhancement.
-* Right to participate in the process of reviewing contributions by others.
-* Right to initiate and participate in discussions in any communication methods.
-* Right to approach any member of the community with matters they believe to be important.
+1. Sustained contributions to Spark: Committers should have a history of major contributions to Spark-CEP. An ideal committer will have contributed broadly throughout the project, and have contributed at least one major component where they have taken an "ownership" role. An ownership role means that existing contributors feel that they should run patches for this component by this person.
 
-##### Responsibilities
-* Responsibility to abide by decisions, once made. They are welcome to provide new, relevant information to reopen decisions.
-* Responsibility for issues and bugs introduced by one’s own contributions.
-* Responsibility to respect the rules of the community.
-* Responsibility to provide constructive advice whenever participating in discussions and in the review of contributions.
+1. Quality of contributions: Committers more than any other community member should submit simple, well-tested, and well-designed patches. In addition, they should show sufficient expertise to be able to review patches, including making sure they fit within Spark-CEP's engineering practices (testability, documentation, API stability, code style, etc). The committership is collectively responsible for the software quality and maintainability of Spark.
 
-#### Committer
-A **_Committer_** is a Contributor who is also responsible for the maintenance of JerryScript source code as well as knowing, directing and anticipating the needs of a given Spark-CEP source code.
-
-Committers have the following rights and responsibilities, in addition to those listed for Contributors:
-
-##### Rights
-* Right to set the overall organization of the source code of the project
-* Right to participate in the decision-making of the project, in conjunction with the Reviewers.
-* Right to set goals for the short and medium terms for the project being maintained.
-* Right to exceptionally make more invasive changes to the source code, when required.
-* Right to approve own contribution, after discussing with other Contributors.
-* Right and responsibility to participate in the feature development process.
-
-##### Responsibilities
-* Responsibility to guide and direct the development towards goals.
-* Responsibility to sets the goals and roadmap for the project
-* Responsibility to ensure all contributions of the project have been reviewed within reasonable time.
-* Responsibility to ensure the quality of the code to expected levels.
-* Responsibility to monitor discussions in the community.
-* Responsibility to participate in the quality verification and release process, when those happen.
-* Responsibility to oversee and facilitate the development of the Spark-CEP source code under the governance rules of the Spark-CEP Open Source project.
+1. Community involvement: Committers should have a constructive and friendly attitude in all community interactions. They should also be active on the dev and user list and help mentor newer contributors and users. In design discussions, committers should maintain a professional and diplomatic approach, even in the face of disagreement.
