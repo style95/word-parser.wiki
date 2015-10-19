@@ -1,5 +1,5 @@
-#Project Roles
+##Project Roles
 
-##Committer
+###Committer
 
-##Contributor
+###Contributor
