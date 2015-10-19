@@ -10,4 +10,4 @@
 
 ## Development
 * [Committers](https://github.com/style95/word-parser/wiki/Committers)
-* [How to Contribute](https://github.com/style95/word-parser/wiki/ContributionProcess)
+* [How to Contribute](https://github.com/style95/word-parser/wiki/How_to_Contribute)
