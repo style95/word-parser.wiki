@@ -1,0 +1,1 @@
+[Home](https://github.com/style95/word-parser/wiki/Home)
