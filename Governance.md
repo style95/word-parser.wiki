@@ -2,6 +2,7 @@
 
 The **_Spark-CEP_** Project currently recognizes the following two official roles: Committer, and Contributor
 
+
 #### Contributor
 A **_Contributor_** is a developer who wishes to contribute to the project, at any level.
 Contributors who show dedication and skill are rewarded with additional rights and responsibilities. Their opinions weight more when decision are made, in a fully meritocratic fashion.
