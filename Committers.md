@@ -14,7 +14,7 @@ Spark-CEP development changes to the code are approved through consensus. We use
 
 
 #### Becoming a Committer
-To get started contributing to Spark-CEP, learn how to contribute – anyone can submit patches, documentation and examples to the project.
+To get started contributing to Spark-CEP, learn [how to contribute](https://github.com/style95/word-parser/wiki/ContributionProcess) – anyone can submit patches, documentation and examples to the project.
 There is no explicit PMC(Projet Management Committee) in Spark-CEP. The one of committers can recommends new candidates from the active contributors, based on their contributions to Spark-CEP. And the candidates are promoted by voting among all committers.  The qualifications for new committers include:
 
 1. Sustained contributions to Spark: Committers should have a history of major contributions to Spark-CEP. An ideal committer will have contributed broadly throughout the project, and have contributed at least one major component where they have taken an "ownership" role. An ownership role means that existing contributors feel that they should run patches for this component by this person.
