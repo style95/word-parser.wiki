@@ -2,7 +2,8 @@
 Contributing to Spark-CEP doesn't just mean writing code. Testing releases, and improving documentation are also welcome. In fact, proposing significant code changes usually requires first gaining experience and credibility within the community by helping in other ways.
 
 #### Pull Request
-
+Pull Request is a process to merge changes from contributors in main code branch. First, contributors are supposed to fork main branch using their own github account. Then, they make some changes relevant to specific issue. After committing to contributor`s own forked project, they can initiate the pull request. After reviewing the pull request by committers, changes will be merged into main code branch.
+For more information, please refer to [_"Pull Request"_](https://help.github.com/articles/using-pull-requests/) and [_"Fork a repo"_](https://help.github.com/articles/fork-a-repo/).
 #### Review Process
 Spark-CEP development changes to the code are approved through consensus. We use a review-then-commit model, where at least one committer other than the patch author has to review and approve it before it gets merged, and any committer may vote against it. For certain modules, changes to the architecture and public API should also be reviewed by a committer for that module (which may or may not be the same as the main reviewer) before being merged.
 
